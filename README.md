@@ -20,7 +20,7 @@ log of everything you've done.
 Here's a short example:
 
 ```
-Wed 20 May
+% Wed 20 May
 [ ] do this task today
 [v] this task is done
 [ ] this is an open task with sub-tasks
@@ -130,6 +130,10 @@ to do something. Does 'clean the kitchen' have a due date? Not really, but if yo
 time this Tuesday, that's when you schedule it. Here's an example workflow:
 
 ![Example of using dates](example_images/sample_date.png)
+
+The current implementation also highlights lines starting with 'Mon', 'Tue', 'Wed' etc.,
+but this behaviour is deprecated in favour of a more international approach.
+Date indicators now start with a `%`.
 
 
 #### Time
