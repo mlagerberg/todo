@@ -1,19 +1,29 @@
 {
   "name": "todo-highlighter",
+  "publisher": "mlagerberg",
   "displayName": "TODO Highlighter",
   "description": "Syntax highlighting for TODO files",
-  "version": "0.0.1",
+  "website": "https://droptablecompanies.eu/",
+  "author": "Mathijs Lagerberg (info@droptablecompanies.com)",
+  "version": "0.2.0",
   "engines": {
-    "vscode": "^1.90.0"
+    "vscode": "^1.74.0"
   },
   "categories": [
     "Programming Languages"
   ],
+	"keywords": [
+		"txt",
+		"todo",
+		"To Do",
+		"Task list",
+		"Tasks"
+	],
   "contributes": {
     "languages": [{
       "id": "todo",
       "aliases": ["TODO", "todo"],
-      "extensions": [".txt"],
+      "extensions": [".todo.txt", ".txt"],
       "configuration": "./language-configuration.json"
     }],
     "grammars": [{

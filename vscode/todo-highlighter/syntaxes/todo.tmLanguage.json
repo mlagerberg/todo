@@ -3,6 +3,7 @@
 	"name": "TODO",
 	"scopeName": "source.todo",
 	"fileTypes": [
+		"todo.txt",
 		"txt"
 	],
 	"patterns": [
@@ -270,12 +271,18 @@
 		"day_separators": {
 			"patterns": [
 				{
-					"match": "^(ma|di|wo|woe|do|vr|vrij|za/zo|za|zo)[a-zA-Z0-9\\s]*",
-					"name": "constant.numeric"
-				},
-				{
-					"match": "^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-zA-Z0-9\\s]*",
-					"name": "constant.numeric"
+					"begin": "^%.*?(?= -|$)",
+					"beginCaptures": {
+						"0": {
+							"name": "constant.numeric markup.bold"
+						}
+					},
+					"end": "$",
+					"patterns": [
+						{
+							"include": "#day_label"
+						}
+					]
 				},
 				{
 					"match": "^-{3,}$",
@@ -284,6 +291,22 @@
 				{
 					"match": "^=+$",
 					"name": "markup.inserted"
+				}
+			]
+		},
+		"day_label": {
+			"begin": "-",
+			"end": "$",
+			"name": "markup.italic",
+			"patterns": [
+				{
+					"include": "#timestamp"
+				},
+				{
+					"include": "#name"
+				},
+				{
+					"include": "#hashtag"
 				}
 			]
 		},
@@ -309,6 +332,9 @@
 				},
 				{
 					"include": "#name"
+				},
+				{
+					"include": "#hashtag"
 				}
 			]
 		},
@@ -347,6 +373,10 @@
 		"name": {
 			"match": "@[a-zA-Z0-9]+",
 			"name": "variable.language.python"
+		},
+		"hashtag": {
+			"match": "#[a-zA-Z0-9]+",
+			"name": "comment.line"
 		}
 	}
 }

@@ -1,6 +1,7 @@
 
 === Issue tracker / changelog ===
 
+[v] update VSCode extension instructions; copying folder no longer works
 [ ] Add to the Sublime package manager
 [?] Make it look better in other Sublime themes
 [v] Create highlighter for other editors

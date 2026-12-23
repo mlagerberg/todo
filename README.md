@@ -148,11 +148,19 @@ On Mac, you can copy the `todo.sublime-syntax` file to `~/Library/Application Su
 
 On Windows, to `C:\Users\{username}\AppData\Roaming\Sublime Text 3\Packages\User\`.
 
+#### VSCode
+
+[Get the `.vsix` file here][releases].
+In VSCode, open the Command Palette (`Cmd+Shift+P` / `Ctrl+Shift+P`), choose **Extensions: Install from VSIX...** and select the downloaded file.
+
+#### Nano
+
+Copy the content of `nano/todo.nano` into your `~/.nanorc`. The nano syntax highlighter is a simplified version.
 
 # License
 
 ```
-Copyright © 2020-2022 Mathijs Lagerberg
+Copyright © 2020-2026 Mathijs Lagerberg
 This work is free. You can redistribute it and/or modify it under the
 terms of the Do What The Fuck You Want To Public License, Version 2,
 as published by Sam Hocevar. See the COPYING file for more details.
@@ -160,3 +168,4 @@ as published by Sam Hocevar. See the COPYING file for more details.
 
 
 [todotxt]: https://github.com/todotxt/todo.txt
+[releases]: https://github.com/mlagerberg/todo/releases
