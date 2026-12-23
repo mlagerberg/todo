@@ -3,8 +3,8 @@
 
 [ ] Add to the Sublime package manager
 [?] Make it look better in other Sublime themes
-[?] Create highlighter for other editors
-[ ] Support day names in other languages
+[v] Create highlighter for other editors
+[x] Support day names in other languages
 [ ] Allow uppercase v and x
 [v] Mark important tasks with a !
 [v] Remove association with .md files

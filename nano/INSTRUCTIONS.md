@@ -8,4 +8,4 @@ Copy the contents of the `todo.nanorc` file into either
 
 Create the file if it doesn't exist yet, append it otherwise.
 
-Restart nano and open a `.txt` file.
+Restart nano and open a `*.todo.txt` file.
